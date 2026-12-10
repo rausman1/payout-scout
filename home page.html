@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payout Scout: compare prediction market payouts</title>
+<meta name="description" content="Payout Scout is a free, read-only browser extension that compares what the same bet pays on Kalshi, Polymarket, and Novig.">
+<style>
+  :root { --bg:#eef1f5; --panel:#fff; --ink:#111827; --mute:#556070; --line:#e5e8ed; --accent:#0b6b3d; --accent-ink:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b0e13; --panel:#151a21; --ink:#f1f4f8; --mute:#a6afbc; --line:#262d37; --accent:#4fd18b; --accent-ink:#06210f; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 24px auto; padding: 28px 28px 36px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 18px; margin: 32px 0 6px; }
+  p, li { margin: 8px 0; }
+  ol, ul { padding-left: 1.4rem; }
+  a { color: var(--accent); }
+  .lead { font-size: 18px; color: var(--mute); margin: 0 0 20px; }
+  .button { display: inline-block; padding: 12px 22px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; border-radius: 10px; }
+  .button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .note { color: var(--mute); font-size: 14px; }
+  .fine { color: var(--mute); font-size: 13.5px; border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; }
+  code { background: var(--bg); padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+  @media (max-width: 720px) { main { margin: 0; border: 0; border-radius: 0; padding: 22px 16px 32px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Payout Scout</h1>
+  <p class="lead">See what the same bet pays on Kalshi, Polymarket, and Novig, and where you'd get the most.</p>
+
+  <p>Payout Scout is a free browser extension. Open a market on a supported site and it shows how the payout compares with the same bet on the other platforms. It is read-only: it never places bets, never logs in, and never touches your account.</p>
+
+  <p><a class="button" href="https://github.com/rausman1/payout-scout/releases/latest">Download the latest version</a></p>
+  <p class="note">On the page that opens, scroll to <strong>Assets</strong> and click the <code>.zip</code> file. This is the only official download. Don't install copies from anywhere else.</p>
+
+  <h2>How to install (Chrome, Edge, Brave, Opera)</h2>
+  <ol>
+    <li>Unzip the download into a folder you'll keep, such as <code>Documents\PayoutScout</code>. Don't delete or move it afterward, or the extension will stop working.</li>
+    <li>Open your browser's extensions page: type <code>chrome://extensions</code> (or <code>edge://extensions</code> in Edge) in the address bar.</li>
+    <li>Turn on <strong>Developer mode</strong> (top right in Chrome, left side in Edge).</li>
+    <li>Click <strong>Load unpacked</strong> and choose the unzipped folder, the one that contains <code>manifest.json</code>.</li>
+    <li>Pin Payout Scout from the puzzle-piece menu, then open a market page on a supported site.</li>
+  </ol>
+  <p class="note">Your browser may show a notice about developer-mode extensions when it starts. That's because this extension isn't installed from a store. You can dismiss it.</p>
+
+  <h2>Check your download</h2>
+  <p>You can confirm the file is the real one by comparing its SHA-256 checksum with the one listed on the <a href="https://github.com/rausman1/payout-scout">project page</a>. In PowerShell, run <code>certutil -hashfile yourfile.zip SHA256</code>. If the two don't match exactly, delete the file and don't install it.</p>
+
+  <h2>How to update</h2>
+  <p>Download the newest zip, replace the contents of your install folder with the new files, then click the reload arrow on the Payout Scout card on the extensions page.</p>
+
+  <h2>Why isn't it in the Chrome Web Store?</h2>
+  <p>The Chrome Web Store declined to list it because it treats betting-related tools as gambling content. Payout Scout only compares prices and doesn't place bets, so it is shared directly here instead.</p>
+
+  <h2>Privacy and support</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li>Questions or problems: <a href="mailto:payoutscout4@gmail.com">payoutscout4@gmail.com</a></li>
+    <li><a href="https://github.com/rausman1/payout-scout">Project page on GitHub</a></li>
+  </ul>
+
+  <p class="fine">Payout Scout is an independent project. It is not affiliated with, endorsed by, or sponsored by Kalshi, Polymarket, Novig, or any other platform; all names belong to their owners. Prices shown may be delayed, incomplete, or wrong, so always confirm the real price on the platform before you act. It is not financial, legal, or betting advice. Prediction markets carry risk, including loss of money, and may not be available in every state or country. You must meet each platform's age and location requirements. This software is provided "as is," without warranties, and you use it at your own risk.</p>
+</main>
+</body>
+</html>
